@@ -1,3 +1,8 @@
+# Specs
+* 5ft x 10ft workarea
+* vacuum table with replaceable top layer
+* 14000 RPM spindle speed
+
 # CAM Workflow
 
 ## Using VCarve
