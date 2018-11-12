@@ -3,7 +3,7 @@
 * spec b
 
 # CAM Workflow
-## Using Warm
+## Using Wam
 TODO: write this section!
 
 # Machine Operation
