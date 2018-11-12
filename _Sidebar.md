@@ -2,4 +2,4 @@
 * [Prusa MK3 3D Printer]()
 * [Silhouette Cameo 2 Vinyl Cutter]()
 * [Wazer Desktop Waterjet]()
-* [Shopbot]()
+* [Shopbot](https://github.com/machineagency/machineagency.github.io/wiki/Shopbot)
