@@ -1,5 +1,5 @@
 [Lab Tools](https://github.com/machineagency/machineagency.github.io/wiki/Lab-Tools)
 * [Prusa MK3 3D Printer]()
 * [Silhouette Cameo 2 Vinyl Cutter]()
-* [Wazer Desktop Waterjet]()
+* [Wazer Desktop Waterjet](https://github.com/machineagency/machineagency.github.io/wiki/Wazer-Desktop-Waterjet)
 * [Shopbot](https://github.com/machineagency/machineagency.github.io/wiki/Shopbot)
