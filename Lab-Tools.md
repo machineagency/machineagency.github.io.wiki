@@ -4,8 +4,10 @@ Our lab tools are spread across campus! Tools are sorted by location.
 
 ## Lab 420 Tools:
 [Prusa MK3 3D Printer]()
+
 [Silhouette Cameo 2 Vinyl Cutter]()
 
 ## CoMotion Makerspace
-[Wazer Desktop Waterjet])
+[Wazer Desktop Waterjet]()
+
 [Shopbot]()
