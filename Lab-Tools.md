@@ -10,4 +10,4 @@ Our lab tools are spread across campus! Tools are sorted by location.
 ## CoMotion Makerspace
 [Wazer Desktop Waterjet]()
 
-[Shopbot]()
+[Shopbot](https://github.com/machineagency/machineagency.github.io/wiki/Shopbot)
