@@ -8,6 +8,6 @@ Our lab tools are spread across campus! Tools are sorted by location.
 [Silhouette Cameo 2 Vinyl Cutter]()
 
 ## CoMotion Makerspace
-[Wazer Desktop Waterjet]()
+[Wazer Desktop Waterjet](https://github.com/machineagency/machineagency.github.io/wiki/Wazer-Desktop-Waterjet)
 
 [Shopbot](https://github.com/machineagency/machineagency.github.io/wiki/Shopbot)
